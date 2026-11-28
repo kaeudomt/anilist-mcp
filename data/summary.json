@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-11-28T00:25:08Z",
+  "refreshed_at_utc": "2026-11-28T22:42:51Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
-  "total_entries": 177,
-  "completed_count": 66,
+  "total_entries": 178,
+  "completed_count": 67,
   "currently_watching_count": 4,
   "status_counts": {
-    "COMPLETED": 66,
+    "COMPLETED": 67,
     "CURRENT": 4,
     "DROPPED": 6,
     "PAUSED": 1,
     "PLANNING": 100,
     "REPEATING": 0
   },
-  "rated_entries": 71,
-  "mean_score": 6.883,
-  "median_score": 7.4,
+  "rated_entries": 72,
+  "mean_score": 6.864,
+  "median_score": 7.35,
   "score_distribution": [
     {
       "score": 2,
@@ -69,6 +69,10 @@
     },
     {
       "score": 5.4,
+      "count": 1
+    },
+    {
+      "score": 5.5,
       "count": 1
     },
     {
@@ -320,6 +324,20 @@
   ],
   "recently_completed": [
     {
+      "media_id": 104157,
+      "title": "Rascal Does Not Dream of a Dreaming Girl",
+      "status": "COMPLETED",
+      "score": 5.5,
+      "progress": 1,
+      "episode_count": 1,
+      "completed_at": {
+        "year": 2026,
+        "month": 11,
+        "day": 28
+      },
+      "site_url": "https://anilist.co/anime/104157"
+    },
+    {
       "media_id": 101291,
       "title": "Rascal Does Not Dream of Bunny Girl Senpai",
       "status": "COMPLETED",
@@ -444,20 +462,6 @@
         "day": 13
       },
       "site_url": "https://anilist.co/anime/18671"
-    },
-    {
-      "media_id": 16934,
-      "title": "Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel)",
-      "status": "COMPLETED",
-      "score": 8.2,
-      "progress": 1,
-      "episode_count": 1,
-      "completed_at": {
-        "year": 2026,
-        "month": 10,
-        "day": 8
-      },
-      "site_url": "https://anilist.co/anime/16934"
     }
   ],
   "currently_watching": [
@@ -496,7 +500,7 @@
       "title": "FX Fighter Kurumi-chan",
       "status": "CURRENT",
       "score": 3.6,
-      "progress": 8,
+      "progress": 9,
       "episode_count": 12,
       "completed_at": null,
       "site_url": "https://anilist.co/anime/206401"
@@ -525,8 +529,8 @@
     },
     {
       "year": 2026,
-      "started": 37,
-      "completed": 34
+      "started": 38,
+      "completed": 35
     }
   ],
   "ratings_by_release_year": [
@@ -598,9 +602,9 @@
     },
     {
       "year": 2019,
-      "rated_entries": 2,
-      "mean_score": 9,
-      "median_score": 9.0
+      "rated_entries": 3,
+      "mean_score": 7.833,
+      "median_score": 8
     },
     {
       "year": 2020,

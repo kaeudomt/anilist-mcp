@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-11-28T00:25:08Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-11-28T22:42:51Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
-- Total entries: **177**
-- Completed: **66**
+- Total entries: **178**
+- Completed: **67**
 - Currently watching: **4**
-- Rated entries: **71**
+- Rated entries: **72**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.883 / 7.4**
+- Mean / median of positive personal scores: **6.864 / 7.35**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 66, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEATING 0.
+Status counts: COMPLETED 67, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -36,10 +36,11 @@ Status counts: COMPLETED 66, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEA
 - A Certain Dark Item: episode 6/11; 6.
 - Chainsaw Man: episode 6/12; 6.5.
 - Even the Student Council Has Its Holes!: episode 8/12; 3.7.
-- FX Fighter Kurumi-chan: episode 8/12; 3.6.
+- FX Fighter Kurumi-chan: episode 9/12; 3.6.
 
 ## Recently completed
 
+- 2026-11-28: Rascal Does Not Dream of a Dreaming Girl (5.5).
 - 2026-11-15: Rascal Does Not Dream of Bunny Girl Senpai (7.2).
 - 2026-10-25: Made in Abyss: The Golden City of the Scorching Sun (8.5).
 - 2026-10-21: To You in the Beyond (7).
@@ -49,7 +50,6 @@ Status counts: COMPLETED 66, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEA
 - 2026-10-13: Love, Chunibyo & Other Delusions: Take on Me (8.2).
 - 2026-10-13: Love, Chunibyo & Other Delusions - Heart Throb -: The Rikka Wars/ Apocalypse of the Wicked Lord Shingan Reborn (8.5).
 - 2026-10-13: Love, Chunibyo & Other Delusions - Heart Throb - (8.6).
-- 2026-10-08: Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel) (8.2).
 
 ## Score distribution
 
@@ -68,6 +68,7 @@ Status counts: COMPLETED 66, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEA
 | 5 | 1 |
 | 5.2 | 1 |
 | 5.4 | 1 |
+| 5.5 | 1 |
 | 5.8 | 1 |
 | 6 | 3 |
 | 6.3 | 1 |
@@ -105,7 +106,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 10 | 12 |
 | 2024 | 5 | 5 |
 | 2025 | 19 | 13 |
-| 2026 | 37 | 34 |
+| 2026 | 38 | 35 |
 
 ## Ratings by release year
 
@@ -122,7 +123,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2016 | 3 | 7.567 | 7.8 |
 | 2017 | 2 | 8.5 | 8.5 |
 | 2018 | 2 | 7.7 | 7.699999999999999 |
-| 2019 | 2 | 9 | 9.0 |
+| 2019 | 3 | 7.833 | 8 |
 | 2020 | 4 | 7.925 | 7.95 |
 | 2021 | 4 | 7.275 | 7.4 |
 | 2022 | 10 | 7.07 | 7.55 |
