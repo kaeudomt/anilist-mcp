@@ -1,6 +1,6 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-11-29T23:02:09Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-01T07:35:33Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
@@ -11,7 +11,7 @@ For questions about every title or detailed metadata, see [anime-list.json](anim
 - Currently watching: **4**
 - Rated entries: **72**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.864 / 7.35**
+- Mean / median of positive personal scores: **6.875 / 7.35**
 - Zero or missing scores are excluded from score statistics.
 
 Status counts: COMPLETED 67, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEATING 0.
@@ -33,8 +33,8 @@ Status counts: COMPLETED 67, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEA
 
 ## Currently watching
 
-- A Certain Dark Item: episode 6/11; 6.
-- Chainsaw Man: episode 6/12; 6.5.
+- A Certain Dark Item: episode 6/11; 6.8.
+- Chainsaw Man: episode 7/12; 6.5.
 - Even the Student Council Has Its Holes!: episode 8/12; 3.7.
 - FX Fighter Kurumi-chan: episode 9/12; 3.6.
 
@@ -70,11 +70,11 @@ Status counts: COMPLETED 67, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 100, REPEA
 | 5.4 | 1 |
 | 5.5 | 1 |
 | 5.8 | 1 |
-| 6 | 3 |
+| 6 | 2 |
 | 6.3 | 1 |
 | 6.5 | 4 |
 | 6.6 | 2 |
-| 6.8 | 3 |
+| 6.8 | 4 |
 | 7 | 3 |
 | 7.2 | 1 |
 | 7.3 | 1 |
@@ -130,4 +130,4 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 4 | 8.0 | 7.75 |
 | 2024 | 3 | 7.533 | 7.5 |
 | 2025 | 13 | 5.792 | 6.8 |
-| 2026 | 13 | 5.308 | 5.2 |
+| 2026 | 13 | 5.369 | 5.2 |
