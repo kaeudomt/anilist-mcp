@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-02T14:22:13Z",
+  "refreshed_at_utc": "2026-12-03T18:41:54Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
   "total_entries": 181,
-  "completed_count": 68,
+  "completed_count": 69,
   "currently_watching_count": 4,
   "status_counts": {
-    "COMPLETED": 68,
+    "COMPLETED": 69,
     "CURRENT": 4,
     "DROPPED": 6,
     "PAUSED": 1,
-    "PLANNING": 102,
+    "PLANNING": 101,
     "REPEATING": 0
   },
   "rated_entries": 73,
-  "mean_score": 6.884,
+  "mean_score": 6.882,
   "median_score": 7.4,
   "score_distribution": [
     {
@@ -128,8 +128,12 @@
       "count": 1
     },
     {
+      "score": 7.7,
+      "count": 1
+    },
+    {
       "score": 7.8,
-      "count": 4
+      "count": 3
     },
     {
       "score": 7.9,
@@ -342,6 +346,20 @@
       "site_url": "https://anilist.co/anime/153791"
     },
     {
+      "media_id": 127230,
+      "title": "Chainsaw Man",
+      "status": "COMPLETED",
+      "score": 7.7,
+      "progress": 12,
+      "episode_count": 12,
+      "completed_at": {
+        "year": 2026,
+        "month": 12,
+        "day": 2
+      },
+      "site_url": "https://anilist.co/anime/127230"
+    },
+    {
       "media_id": 104157,
       "title": "Rascal Does Not Dream of a Dreaming Girl",
       "status": "COMPLETED",
@@ -452,20 +470,6 @@
         "day": 13
       },
       "site_url": "https://anilist.co/anime/98762"
-    },
-    {
-      "media_id": 20889,
-      "title": "Love, Chunibyo & Other Delusions - Heart Throb -: The Rikka Wars/ Apocalypse of the Wicked Lord Shingan Reborn",
-      "status": "COMPLETED",
-      "score": 8.5,
-      "progress": 1,
-      "episode_count": 1,
-      "completed_at": {
-        "year": 2026,
-        "month": 10,
-        "day": 13
-      },
-      "site_url": "https://anilist.co/anime/20889"
     }
   ],
   "currently_watching": [
@@ -480,14 +484,14 @@
       "site_url": "https://anilist.co/anime/186742"
     },
     {
-      "media_id": 127230,
-      "title": "Chainsaw Man",
+      "media_id": 2167,
+      "title": "Clannad",
       "status": "CURRENT",
-      "score": 7.8,
-      "progress": 9,
-      "episode_count": 12,
+      "score": 0,
+      "progress": 4,
+      "episode_count": 23,
       "completed_at": null,
-      "site_url": "https://anilist.co/anime/127230"
+      "site_url": "https://anilist.co/anime/2167"
     },
     {
       "media_id": 191656,
@@ -533,8 +537,8 @@
     },
     {
       "year": 2026,
-      "started": 39,
-      "completed": 36
+      "started": 40,
+      "completed": 37
     }
   ],
   "ratings_by_release_year": [
@@ -625,7 +629,7 @@
     {
       "year": 2022,
       "rated_entries": 11,
-      "mean_score": 7.109,
+      "mean_score": 7.1,
       "median_score": 7.6
     },
     {

@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-02T14:22:13Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-03T18:41:54Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
 - Total entries: **181**
-- Completed: **68**
+- Completed: **69**
 - Currently watching: **4**
 - Rated entries: **73**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.884 / 7.4**
+- Mean / median of positive personal scores: **6.882 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 68, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 102, REPEATING 0.
+Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 101, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -34,13 +34,14 @@ Status counts: COMPLETED 68, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 102, REPEA
 ## Currently watching
 
 - A Certain Dark Item: episode 6/11; 6.8.
-- Chainsaw Man: episode 9/12; 7.8.
+- Clannad: episode 4/23; unrated.
 - Even the Student Council Has Its Holes!: episode 8/12; 3.7.
 - FX Fighter Kurumi-chan: episode 9/12; 3.6.
 
 ## Recently completed
 
 - 2026-12-02: Made in Abyss: Retsujitsu no Ougonkyou - Papa to Issho (6.2).
+- 2026-12-02: Chainsaw Man (7.7).
 - 2026-11-28: Rascal Does Not Dream of a Dreaming Girl (5.5).
 - 2026-11-15: Rascal Does Not Dream of Bunny Girl Senpai (7.2).
 - 2026-10-25: Made in Abyss: The Golden City of the Scorching Sun (8.5).
@@ -49,7 +50,6 @@ Status counts: COMPLETED 68, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 102, REPEA
 - 2026-10-20: Made in Abyss: Dawn of the Deep Soul (10).
 - 2026-10-19: Made in Abyss (8.5).
 - 2026-10-13: Love, Chunibyo & Other Delusions: Take on Me (8.2).
-- 2026-10-13: Love, Chunibyo & Other Delusions - Heart Throb -: The Rikka Wars/ Apocalypse of the Wicked Lord Shingan Reborn (8.5).
 
 ## Score distribution
 
@@ -82,7 +82,8 @@ Status counts: COMPLETED 68, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 102, REPEA
 | 7.4 | 2 |
 | 7.5 | 4 |
 | 7.6 | 1 |
-| 7.8 | 4 |
+| 7.7 | 1 |
+| 7.8 | 3 |
 | 7.9 | 1 |
 | 8 | 4 |
 | 8.2 | 2 |
@@ -107,7 +108,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 10 | 12 |
 | 2024 | 5 | 5 |
 | 2025 | 19 | 13 |
-| 2026 | 39 | 36 |
+| 2026 | 40 | 37 |
 
 ## Ratings by release year
 
@@ -127,7 +128,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2019 | 3 | 7.833 | 8 |
 | 2020 | 4 | 7.925 | 7.95 |
 | 2021 | 4 | 7.275 | 7.4 |
-| 2022 | 11 | 7.109 | 7.6 |
+| 2022 | 11 | 7.1 | 7.6 |
 | 2023 | 4 | 8.0 | 7.75 |
 | 2024 | 3 | 7.533 | 7.5 |
 | 2025 | 13 | 5.792 | 6.8 |
