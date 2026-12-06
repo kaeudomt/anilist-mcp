@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-05T22:59:28Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-06T23:09:37Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
-- Total entries: **181**
+- Total entries: **182**
 - Completed: **69**
 - Currently watching: **4**
-- Rated entries: **73**
+- Rated entries: **74**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.882 / 7.4**
+- Mean / median of positive personal scores: **6.873 / 7.35**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 101, REPEATING 0.
+Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 102, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -34,7 +34,7 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 101, REPEA
 ## Currently watching
 
 - A Certain Dark Item: episode 6/11; 6.8.
-- Clannad: episode 4/23; unrated.
+- Clannad: episode 7/23; 6.2.
 - Even the Student Council Has Its Holes!: episode 8/12; 3.7.
 - FX Fighter Kurumi-chan: episode 9/12; 3.6.
 
@@ -71,7 +71,7 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 101, REPEA
 | 5.5 | 1 |
 | 5.8 | 1 |
 | 6 | 2 |
-| 6.2 | 1 |
+| 6.2 | 2 |
 | 6.3 | 1 |
 | 6.5 | 3 |
 | 6.6 | 2 |
@@ -114,6 +114,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 
 | Release year | Rated entries | Mean | Median |
 | ---: | ---: | ---: | ---: |
+| 2007 | 1 | 6.2 | 6.2 |
 | 2008 | 1 | 9.2 | 9.2 |
 | 2009 | 1 | 7.4 | 7.4 |
 | 2010 | 2 | 7.0 | 7.0 |

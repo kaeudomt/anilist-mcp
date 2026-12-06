@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-05T22:59:28Z",
+  "refreshed_at_utc": "2026-12-06T23:09:37Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
-  "total_entries": 181,
+  "total_entries": 182,
   "completed_count": 69,
   "currently_watching_count": 4,
   "status_counts": {
@@ -12,12 +12,12 @@
     "CURRENT": 4,
     "DROPPED": 6,
     "PAUSED": 1,
-    "PLANNING": 101,
+    "PLANNING": 102,
     "REPEATING": 0
   },
-  "rated_entries": 73,
-  "mean_score": 6.882,
-  "median_score": 7.4,
+  "rated_entries": 74,
+  "mean_score": 6.873,
+  "median_score": 7.35,
   "score_distribution": [
     {
       "score": 2,
@@ -85,7 +85,7 @@
     },
     {
       "score": 6.2,
-      "count": 1
+      "count": 2
     },
     {
       "score": 6.3,
@@ -487,8 +487,8 @@
       "media_id": 2167,
       "title": "Clannad",
       "status": "CURRENT",
-      "score": 0,
-      "progress": 4,
+      "score": 6.2,
+      "progress": 7,
       "episode_count": 23,
       "completed_at": null,
       "site_url": "https://anilist.co/anime/2167"
@@ -542,6 +542,12 @@
     }
   ],
   "ratings_by_release_year": [
+    {
+      "year": 2007,
+      "rated_entries": 1,
+      "mean_score": 6.2,
+      "median_score": 6.2
+    },
     {
       "year": 2008,
       "rated_entries": 1,
