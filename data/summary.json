@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-10T06:42:22Z",
+  "refreshed_at_utc": "2026-12-11T08:24:58Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
-  "total_entries": 182,
+  "total_entries": 184,
   "completed_count": 69,
   "currently_watching_count": 4,
   "status_counts": {
@@ -12,7 +12,7 @@
     "CURRENT": 4,
     "DROPPED": 6,
     "PAUSED": 1,
-    "PLANNING": 102,
+    "PLANNING": 104,
     "REPEATING": 0
   },
   "rated_entries": 74,

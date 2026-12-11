@@ -3,8 +3,8 @@
   "username": "kaeudomt",
   "anilist_user_id": 6630143,
   "score_format": "POINT_10_DECIMAL",
-  "refreshed_at_utc": "2026-12-10T06:42:22Z",
-  "total_entries": 182,
+  "refreshed_at_utc": "2026-12-11T08:24:58Z",
+  "total_entries": 184,
   "entries": [
     {
       "list_entry_id": 601339931,
@@ -50,7 +50,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791389252,
       "list_updated_at_unix": 1791389252,
-      "media_updated_at_unix": 1796882410
+      "media_updated_at_unix": 1796972421
     },
     {
       "list_entry_id": 601325701,
@@ -112,7 +112,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791385303,
       "list_updated_at_unix": 1791385303,
-      "media_updated_at_unix": 1796875245
+      "media_updated_at_unix": 1796976033
     },
     {
       "list_entry_id": 601020714,
@@ -179,7 +179,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791297270,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882410
+      "media_updated_at_unix": 1796976006
     },
     {
       "list_entry_id": 610240749,
@@ -229,7 +229,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1794441682,
       "list_updated_at_unix": 1794441682,
-      "media_updated_at_unix": 1796882452
+      "media_updated_at_unix": 1796976015
     },
     {
       "list_entry_id": 536789054,
@@ -308,7 +308,72 @@
       "repeat_count": 0,
       "list_created_at_unix": 1771647344,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882409
+      "media_updated_at_unix": 1796976007
+    },
+    {
+      "list_entry_id": 616824958,
+      "media_id": 1887,
+      "title": {
+        "english": "Lucky☆Star",
+        "romaji": "Lucky☆Star",
+        "native": "らき☆すた"
+      },
+      "status": "PLANNING",
+      "progress": 0,
+      "score": 0,
+      "started_at": null,
+      "completed_at": null,
+      "genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "studios": [
+        {
+          "id": 102,
+          "name": "Funimation",
+          "is_main": false,
+          "is_animation_studio": false
+        },
+        {
+          "id": 2,
+          "name": "Kyoto Animation",
+          "is_main": true,
+          "is_animation_studio": true
+        },
+        {
+          "id": 104,
+          "name": "Lantis",
+          "is_main": false,
+          "is_animation_studio": false
+        },
+        {
+          "id": 657,
+          "name": "Lucky Paradise",
+          "is_main": false,
+          "is_animation_studio": false
+        },
+        {
+          "id": 211,
+          "name": "Rakuonsha",
+          "is_main": false,
+          "is_animation_studio": false
+        }
+      ],
+      "release_year": 2007,
+      "release_date": {
+        "year": 2007,
+        "month": 4,
+        "day": 8
+      },
+      "episode_count": 24,
+      "format": "TV",
+      "site_url": "https://anilist.co/anime/1887",
+      "custom_lists": [],
+      "hidden_from_status_lists": false,
+      "repeat_count": 0,
+      "list_created_at_unix": 1796965600,
+      "list_updated_at_unix": 1796965600,
+      "media_updated_at_unix": 1796976039
     },
     {
       "list_entry_id": 601543605,
@@ -392,7 +457,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791458489,
       "list_updated_at_unix": 1796852082,
-      "media_updated_at_unix": 1796882406
+      "media_updated_at_unix": 1796976022
     },
     {
       "list_entry_id": 559290358,
@@ -471,7 +536,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1778489858,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796954485
     },
     {
       "list_entry_id": 552054490,
@@ -538,7 +603,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776750485,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882404
+      "media_updated_at_unix": 1796976005
     },
     {
       "list_entry_id": 585599191,
@@ -631,7 +696,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1785762789,
       "list_updated_at_unix": 1792286887,
-      "media_updated_at_unix": 1796882407
+      "media_updated_at_unix": 1796976013
     },
     {
       "list_entry_id": 608507391,
@@ -700,7 +765,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1793785566,
       "list_updated_at_unix": 1793785566,
-      "media_updated_at_unix": 1796882419
+      "media_updated_at_unix": 1796976042
     },
     {
       "list_entry_id": 537432568,
@@ -786,7 +851,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1771919109,
       "list_updated_at_unix": 1791903091,
-      "media_updated_at_unix": 1796882405
+      "media_updated_at_unix": 1796976037
     },
     {
       "list_entry_id": 561192192,
@@ -840,7 +905,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1778729928,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796972508
     },
     {
       "list_entry_id": 572557973,
@@ -908,7 +973,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782056277,
       "list_updated_at_unix": 1791903092,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 572854587,
@@ -969,7 +1034,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782136308,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882472
+      "media_updated_at_unix": 1796976042
     },
     {
       "list_entry_id": 572781392,
@@ -1055,7 +1120,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782115479,
       "list_updated_at_unix": 1794751901,
-      "media_updated_at_unix": 1796882407
+      "media_updated_at_unix": 1796972409
     },
     {
       "list_entry_id": 577025048,
@@ -1140,7 +1205,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1783266174,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878851
+      "media_updated_at_unix": 1796976019
     },
     {
       "list_entry_id": 600754568,
@@ -1200,7 +1265,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791218751,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882408
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 499248355,
@@ -1289,7 +1354,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1754922884,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882420
+      "media_updated_at_unix": 1796972471
     },
     {
       "list_entry_id": 598290942,
@@ -1339,7 +1404,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1790498834,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882493
+      "media_updated_at_unix": 1796965310
     },
     {
       "list_entry_id": 531303272,
@@ -1418,7 +1483,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1769323071,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882445
+      "media_updated_at_unix": 1796976005
     },
     {
       "list_entry_id": 545865355,
@@ -1472,7 +1537,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1774961777,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796875285
+      "media_updated_at_unix": 1796972485
     },
     {
       "list_entry_id": 606277316,
@@ -1541,7 +1606,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1793015322,
       "list_updated_at_unix": 1793015322,
-      "media_updated_at_unix": 1796882466
+      "media_updated_at_unix": 1796976080
     },
     {
       "list_entry_id": 546168174,
@@ -1601,7 +1666,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1775052512,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882462
+      "media_updated_at_unix": 1796972502
     },
     {
       "list_entry_id": 546931948,
@@ -1691,7 +1756,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1775268436,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878901
+      "media_updated_at_unix": 1796968904
     },
     {
       "list_entry_id": 552054458,
@@ -1778,7 +1843,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776750456,
       "list_updated_at_unix": 1791903092,
-      "media_updated_at_unix": 1796882436
+      "media_updated_at_unix": 1796976018
     },
     {
       "list_entry_id": 525101756,
@@ -1841,7 +1906,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1767377483,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882408
+      "media_updated_at_unix": 1796976006
     },
     {
       "list_entry_id": 538837177,
@@ -1920,7 +1985,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1772530125,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882404
+      "media_updated_at_unix": 1796976010
     },
     {
       "list_entry_id": 601526850,
@@ -1994,7 +2059,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791451894,
       "list_updated_at_unix": 1791903095,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796972486
     },
     {
       "list_entry_id": 598113286,
@@ -2053,7 +2118,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1790442025,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882405
+      "media_updated_at_unix": 1796976014
     },
     {
       "list_entry_id": 601526891,
@@ -2122,7 +2187,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791451923,
       "list_updated_at_unix": 1791903098,
-      "media_updated_at_unix": 1796878842
+      "media_updated_at_unix": 1796976024
     },
     {
       "list_entry_id": 514953470,
@@ -2206,7 +2271,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1762252197,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882445
+      "media_updated_at_unix": 1796976026
     },
     {
       "list_entry_id": 603078030,
@@ -2254,7 +2319,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791903481,
       "list_updated_at_unix": 1791903481,
-      "media_updated_at_unix": 1796882473
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 605373383,
@@ -2330,7 +2395,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1792718830,
       "list_updated_at_unix": 1792718830,
-      "media_updated_at_unix": 1796882430
+      "media_updated_at_unix": 1796976033
     },
     {
       "list_entry_id": 609071365,
@@ -2404,7 +2469,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1794020576,
       "list_updated_at_unix": 1794020576,
-      "media_updated_at_unix": 1796882408
+      "media_updated_at_unix": 1796972418
     },
     {
       "list_entry_id": 551607238,
@@ -2489,7 +2554,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776596906,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882407
+      "media_updated_at_unix": 1796976034
     },
     {
       "list_entry_id": 574354394,
@@ -2551,7 +2616,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782609166,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882417
+      "media_updated_at_unix": 1796976034
     },
     {
       "list_entry_id": 392176972,
@@ -2614,7 +2679,7 @@
       "repeat_count": 1,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882441
+      "media_updated_at_unix": 1796976080
     },
     {
       "list_entry_id": 602986190,
@@ -2670,7 +2735,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791870625,
       "list_updated_at_unix": 1791903093,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976088
     },
     {
       "list_entry_id": 526091882,
@@ -2730,7 +2795,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1767626021,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882455
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 531303296,
@@ -2784,7 +2849,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1769323085,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882429
+      "media_updated_at_unix": 1796976030
     },
     {
       "list_entry_id": 601020707,
@@ -2828,7 +2893,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791297267,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796950909
     },
     {
       "list_entry_id": 392176973,
@@ -2879,7 +2944,7 @@
       "repeat_count": 1,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882443
+      "media_updated_at_unix": 1796976044
     },
     {
       "list_entry_id": 556908998,
@@ -2934,7 +2999,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1778310680,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882406
+      "media_updated_at_unix": 1796976030
     },
     {
       "list_entry_id": 392176976,
@@ -3034,7 +3099,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791903096,
-      "media_updated_at_unix": 1796882417
+      "media_updated_at_unix": 1796976033
     },
     {
       "list_entry_id": 537059786,
@@ -3089,7 +3154,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1771767914,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882424
+      "media_updated_at_unix": 1796976027
     },
     {
       "list_entry_id": 543642607,
@@ -3171,7 +3236,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1774215947,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878823
+      "media_updated_at_unix": 1796976004
     },
     {
       "list_entry_id": 504326949,
@@ -3257,7 +3322,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1757665794,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882416
+      "media_updated_at_unix": 1796976035
     },
     {
       "list_entry_id": 564211965,
@@ -3311,7 +3376,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1779500175,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882431
+      "media_updated_at_unix": 1796976028
     },
     {
       "list_entry_id": 551607625,
@@ -3366,7 +3431,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776597182,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882454
+      "media_updated_at_unix": 1796976054
     },
     {
       "list_entry_id": 547740132,
@@ -3414,7 +3479,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1775463781,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882418
+      "media_updated_at_unix": 1796972414
     },
     {
       "list_entry_id": 522563274,
@@ -3486,7 +3551,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1766382196,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878809
+      "media_updated_at_unix": 1796976008
     },
     {
       "list_entry_id": 499348338,
@@ -3569,7 +3634,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1754978849,
       "list_updated_at_unix": 1792717622,
-      "media_updated_at_unix": 1796882432
+      "media_updated_at_unix": 1796976048
     },
     {
       "list_entry_id": 529605148,
@@ -3616,7 +3681,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1768734139,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882431
+      "media_updated_at_unix": 1796976006
     },
     {
       "list_entry_id": 475132140,
@@ -3719,7 +3784,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882406
+      "media_updated_at_unix": 1796972433
     },
     {
       "list_entry_id": 603038508,
@@ -3788,7 +3853,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791890573,
       "list_updated_at_unix": 1791903097,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 551607572,
@@ -3830,7 +3895,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776597143,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796871706
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 551672681,
@@ -3886,7 +3951,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776617299,
       "list_updated_at_unix": 1791903091,
-      "media_updated_at_unix": 1796882428
+      "media_updated_at_unix": 1796976044
     },
     {
       "list_entry_id": 553671518,
@@ -3973,7 +4038,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1777278043,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882419
+      "media_updated_at_unix": 1796976005
     },
     {
       "list_entry_id": 575137274,
@@ -4021,7 +4086,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782828499,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878866
+      "media_updated_at_unix": 1796976095
     },
     {
       "list_entry_id": 521493325,
@@ -4062,7 +4127,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1765885960,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882450
+      "media_updated_at_unix": 1796972508
     },
     {
       "list_entry_id": 552390725,
@@ -4146,7 +4211,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776869981,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882404
+      "media_updated_at_unix": 1796976029
     },
     {
       "list_entry_id": 604911457,
@@ -4207,7 +4272,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1792509843,
       "list_updated_at_unix": 1792652332,
-      "media_updated_at_unix": 1796882483
+      "media_updated_at_unix": 1796972469
     },
     {
       "list_entry_id": 569138649,
@@ -4279,7 +4344,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1780925246,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878864
+      "media_updated_at_unix": 1796976020
     },
     {
       "list_entry_id": 475266484,
@@ -4368,7 +4433,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1745110839,
       "list_updated_at_unix": 1795015534,
-      "media_updated_at_unix": 1796882416
+      "media_updated_at_unix": 1796976018
     },
     {
       "list_entry_id": 392176998,
@@ -4451,7 +4516,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882431
+      "media_updated_at_unix": 1796976007
     },
     {
       "list_entry_id": 525080332,
@@ -4526,7 +4591,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1767375253,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882412
+      "media_updated_at_unix": 1796976045
     },
     {
       "list_entry_id": 606013047,
@@ -4574,7 +4639,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1792943032,
       "list_updated_at_unix": 1792943032,
-      "media_updated_at_unix": 1796882421
+      "media_updated_at_unix": 1796976024
     },
     {
       "list_entry_id": 552055993,
@@ -4617,7 +4682,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776750926,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882442
+      "media_updated_at_unix": 1796976012
     },
     {
       "list_entry_id": 613587831,
@@ -4674,7 +4739,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1795855398,
       "list_updated_at_unix": 1795857565,
-      "media_updated_at_unix": 1796882415
+      "media_updated_at_unix": 1796976058
     },
     {
       "list_entry_id": 608507818,
@@ -4759,7 +4824,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1793785883,
       "list_updated_at_unix": 1793785883,
-      "media_updated_at_unix": 1796882430
+      "media_updated_at_unix": 1796976029
     },
     {
       "list_entry_id": 392176999,
@@ -4843,7 +4908,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882448
+      "media_updated_at_unix": 1796976030
     },
     {
       "list_entry_id": 545618277,
@@ -4918,7 +4983,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1774879961,
       "list_updated_at_unix": 1791903099,
-      "media_updated_at_unix": 1796882413
+      "media_updated_at_unix": 1796976044
     },
     {
       "list_entry_id": 615333450,
@@ -4970,7 +5035,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1796545670,
       "list_updated_at_unix": 1796545670,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796968904
     },
     {
       "list_entry_id": 600754681,
@@ -5036,7 +5101,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791218786,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882438
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 392176978,
@@ -5100,7 +5165,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791903090,
-      "media_updated_at_unix": 1796882406
+      "media_updated_at_unix": 1796976014
     },
     {
       "list_entry_id": 605034587,
@@ -5148,7 +5213,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1792551526,
       "list_updated_at_unix": 1792551550,
-      "media_updated_at_unix": 1796868120
+      "media_updated_at_unix": 1796947666
     },
     {
       "list_entry_id": 605117025,
@@ -5243,7 +5308,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1792583751,
       "list_updated_at_unix": 1792989663,
-      "media_updated_at_unix": 1796882450
+      "media_updated_at_unix": 1796976066
     },
     {
       "list_entry_id": 392176990,
@@ -5353,7 +5418,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1792913127,
-      "media_updated_at_unix": 1796882463
+      "media_updated_at_unix": 1796976065
     },
     {
       "list_entry_id": 570979700,
@@ -5425,7 +5490,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1781540262,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882463
+      "media_updated_at_unix": 1796976027
     },
     {
       "list_entry_id": 553671570,
@@ -5486,7 +5551,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1777278077,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882412
+      "media_updated_at_unix": 1796976007
     },
     {
       "list_entry_id": 574786494,
@@ -5541,7 +5606,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782728938,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882410
+      "media_updated_at_unix": 1796976006
     },
     {
       "list_entry_id": 545590321,
@@ -5631,7 +5696,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1774870178,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882438
+      "media_updated_at_unix": 1796976007
     },
     {
       "list_entry_id": 545900449,
@@ -5706,7 +5771,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1774972944,
       "list_updated_at_unix": 1791903089,
-      "media_updated_at_unix": 1796882413
+      "media_updated_at_unix": 1796976051
     },
     {
       "list_entry_id": 546157732,
@@ -5769,7 +5834,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1775048441,
       "list_updated_at_unix": 1795015550,
-      "media_updated_at_unix": 1796882430
+      "media_updated_at_unix": 1796976017
     },
     {
       "list_entry_id": 531303693,
@@ -5826,7 +5891,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1769323365,
       "list_updated_at_unix": 1796224679,
-      "media_updated_at_unix": 1796882417
+      "media_updated_at_unix": 1796976011
     },
     {
       "list_entry_id": 392176984,
@@ -5883,7 +5948,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878814
+      "media_updated_at_unix": 1796976030
     },
     {
       "list_entry_id": 392176975,
@@ -5945,7 +6010,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791903098,
-      "media_updated_at_unix": 1796882470
+      "media_updated_at_unix": 1796976013
     },
     {
       "list_entry_id": 499340591,
@@ -6024,7 +6089,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1754973432,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882434
+      "media_updated_at_unix": 1796976023
     },
     {
       "list_entry_id": 392176987,
@@ -6086,7 +6151,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882455
+      "media_updated_at_unix": 1796976011
     },
     {
       "list_entry_id": 392176979,
@@ -6150,7 +6215,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878858
+      "media_updated_at_unix": 1796976080
     },
     {
       "list_entry_id": 392176993,
@@ -6227,7 +6292,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882407
+      "media_updated_at_unix": 1796976040
     },
     {
       "list_entry_id": 484291051,
@@ -6339,7 +6404,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1748411045,
       "list_updated_at_unix": 1791903089,
-      "media_updated_at_unix": 1796882424
+      "media_updated_at_unix": 1796976017
     },
     {
       "list_entry_id": 533005680,
@@ -6423,7 +6488,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1769955656,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882491
+      "media_updated_at_unix": 1796976013
     },
     {
       "list_entry_id": 392176977,
@@ -6504,7 +6569,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1793015630,
-      "media_updated_at_unix": 1796878916
+      "media_updated_at_unix": 1796976018
     },
     {
       "list_entry_id": 609105963,
@@ -6559,7 +6624,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1794032007,
       "list_updated_at_unix": 1794032007,
-      "media_updated_at_unix": 1796882427
+      "media_updated_at_unix": 1796976006
     },
     {
       "list_entry_id": 392176994,
@@ -6636,7 +6701,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878826
+      "media_updated_at_unix": 1796976005
     },
     {
       "list_entry_id": 392176988,
@@ -6692,7 +6757,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882483
+      "media_updated_at_unix": 1796968857
     },
     {
       "list_entry_id": 591933785,
@@ -6746,7 +6811,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788131538,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976056
     },
     {
       "list_entry_id": 487194899,
@@ -6813,7 +6878,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1749832849,
       "list_updated_at_unix": 1791903095,
-      "media_updated_at_unix": 1796882441
+      "media_updated_at_unix": 1796968874
     },
     {
       "list_entry_id": 545267415,
@@ -6900,7 +6965,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1774787483,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882442
+      "media_updated_at_unix": 1796976009
     },
     {
       "list_entry_id": 522877633,
@@ -6977,7 +7042,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1766531051,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882454
+      "media_updated_at_unix": 1796976006
     },
     {
       "list_entry_id": 475132141,
@@ -7071,7 +7136,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882407
+      "media_updated_at_unix": 1796976038
     },
     {
       "list_entry_id": 475132142,
@@ -7168,7 +7233,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882407
+      "media_updated_at_unix": 1796976038
     },
     {
       "list_entry_id": 536061504,
@@ -7242,7 +7307,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1771300408,
       "list_updated_at_unix": 1791903087,
-      "media_updated_at_unix": 1796882440
+      "media_updated_at_unix": 1796976016
     },
     {
       "list_entry_id": 592539365,
@@ -7350,7 +7415,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788360095,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878851
+      "media_updated_at_unix": 1796976059
     },
     {
       "list_entry_id": 392176969,
@@ -7419,7 +7484,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882404
+      "media_updated_at_unix": 1796972410
     },
     {
       "list_entry_id": 553200537,
@@ -7476,7 +7541,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1777132749,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882413
+      "media_updated_at_unix": 1796976070
     },
     {
       "list_entry_id": 514278250,
@@ -7536,7 +7601,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1761910903,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882447
+      "media_updated_at_unix": 1796976011
     },
     {
       "list_entry_id": 551607193,
@@ -7626,7 +7691,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776596874,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882442
+      "media_updated_at_unix": 1796976035
     },
     {
       "list_entry_id": 489889880,
@@ -7685,7 +7750,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1751098356,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882421
+      "media_updated_at_unix": 1796976037
     },
     {
       "list_entry_id": 592537953,
@@ -7751,7 +7816,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788359323,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882409
+      "media_updated_at_unix": 1796976018
     },
     {
       "list_entry_id": 608526853,
@@ -7852,7 +7917,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1793794502,
       "list_updated_at_unix": 1793794502,
-      "media_updated_at_unix": 1796875250
+      "media_updated_at_unix": 1796976020
     },
     {
       "list_entry_id": 614556261,
@@ -7907,7 +7972,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1796218794,
       "list_updated_at_unix": 1796218812,
-      "media_updated_at_unix": 1796857324
+      "media_updated_at_unix": 1796947666
     },
     {
       "list_entry_id": 392176992,
@@ -7993,7 +8058,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791903093,
-      "media_updated_at_unix": 1796882416
+      "media_updated_at_unix": 1796976008
     },
     {
       "list_entry_id": 610850744,
@@ -8038,7 +8103,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1794703838,
       "list_updated_at_unix": 1794703838,
-      "media_updated_at_unix": 1796882450
+      "media_updated_at_unix": 1796976030
     },
     {
       "list_entry_id": 564524788,
@@ -8121,7 +8186,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1779593405,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882405
+      "media_updated_at_unix": 1796976005
     },
     {
       "list_entry_id": 392176980,
@@ -8187,7 +8252,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1795494699,
-      "media_updated_at_unix": 1796882465
+      "media_updated_at_unix": 1796965238
     },
     {
       "list_entry_id": 553457326,
@@ -8271,7 +8336,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1777212441,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882469
+      "media_updated_at_unix": 1796976015
     },
     {
       "list_entry_id": 475132138,
@@ -8333,7 +8398,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791833135,
-      "media_updated_at_unix": 1796882453
+      "media_updated_at_unix": 1796976038
     },
     {
       "list_entry_id": 575139330,
@@ -8375,7 +8440,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782828844,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882469
+      "media_updated_at_unix": 1796976064
     },
     {
       "list_entry_id": 570972382,
@@ -8435,7 +8500,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1781539723,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796972508
     },
     {
       "list_entry_id": 392176970,
@@ -8504,7 +8569,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882409
+      "media_updated_at_unix": 1796976076
     },
     {
       "list_entry_id": 590237332,
@@ -8553,7 +8618,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1787485842,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882419
+      "media_updated_at_unix": 1796976018
     },
     {
       "list_entry_id": 531371424,
@@ -8619,7 +8684,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1769350388,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882409
+      "media_updated_at_unix": 1796976020
     },
     {
       "list_entry_id": 564524759,
@@ -8679,7 +8744,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1779593389,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976078
     },
     {
       "list_entry_id": 538801404,
@@ -8770,7 +8835,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1772512121,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882436
+      "media_updated_at_unix": 1796976017
     },
     {
       "list_entry_id": 475132133,
@@ -8862,7 +8927,7 @@
       "repeat_count": 2,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882414
+      "media_updated_at_unix": 1796976031
     },
     {
       "list_entry_id": 517722621,
@@ -8963,7 +9028,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1763808825,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882501
+      "media_updated_at_unix": 1796972508
     },
     {
       "list_entry_id": 485146415,
@@ -9010,7 +9075,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1748795246,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882408
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 493705218,
@@ -9093,7 +9158,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1752448545,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882428
+      "media_updated_at_unix": 1796976037
     },
     {
       "list_entry_id": 486312181,
@@ -9199,7 +9264,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1749362755,
       "list_updated_at_unix": 1791903097,
-      "media_updated_at_unix": 1796882433
+      "media_updated_at_unix": 1796976016
     },
     {
       "list_entry_id": 603078568,
@@ -9253,7 +9318,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1791903547,
       "list_updated_at_unix": 1791903547,
-      "media_updated_at_unix": 1796882463
+      "media_updated_at_unix": 1796976050
     },
     {
       "list_entry_id": 592538092,
@@ -9324,7 +9389,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788359396,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796875240
+      "media_updated_at_unix": 1796968858
     },
     {
       "list_entry_id": 537638963,
@@ -9383,7 +9448,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1772016633,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882426
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 483983147,
@@ -9455,7 +9520,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1748272159,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882431
+      "media_updated_at_unix": 1796976004
     },
     {
       "list_entry_id": 576079785,
@@ -9542,7 +9607,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1783074089,
       "list_updated_at_unix": 1793009737,
-      "media_updated_at_unix": 1796882441
+      "media_updated_at_unix": 1796976021
     },
     {
       "list_entry_id": 475132135,
@@ -9603,7 +9668,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882413
+      "media_updated_at_unix": 1796976067
     },
     {
       "list_entry_id": 533621470,
@@ -9663,7 +9728,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1770198400,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882432
+      "media_updated_at_unix": 1796976063
     },
     {
       "list_entry_id": 497449780,
@@ -9755,7 +9820,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1754037990,
       "list_updated_at_unix": 1791903093,
-      "media_updated_at_unix": 1796882418
+      "media_updated_at_unix": 1796976010
     },
     {
       "list_entry_id": 525682720,
@@ -9817,7 +9882,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1767534160,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882470
+      "media_updated_at_unix": 1796976090
     },
     {
       "list_entry_id": 500017693,
@@ -9901,13 +9966,13 @@
       "repeat_count": 0,
       "list_created_at_unix": 1755337780,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882441
+      "media_updated_at_unix": 1796976089
     },
     {
       "list_entry_id": 592240046,
       "media_id": 178972,
       "title": {
-        "english": null,
+        "english": "GROTESQQQUE",
         "romaji": "GROTESQQQUE",
         "native": "GROTESQQQUE-グロテスク-"
       },
@@ -9958,7 +10023,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788233197,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878851
+      "media_updated_at_unix": 1796972430
     },
     {
       "list_entry_id": 521649838,
@@ -10012,7 +10077,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1765964897,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882423
+      "media_updated_at_unix": 1796976045
     },
     {
       "list_entry_id": 491314192,
@@ -10091,7 +10156,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1751643840,
       "list_updated_at_unix": 1791833397,
-      "media_updated_at_unix": 1796882455
+      "media_updated_at_unix": 1796976006
     },
     {
       "list_entry_id": 491047654,
@@ -10200,7 +10265,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1751548022,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882405
+      "media_updated_at_unix": 1796976044
     },
     {
       "list_entry_id": 493705123,
@@ -10265,7 +10330,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1752448506,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882421
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 497449803,
@@ -10360,7 +10425,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1754038034,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976067
     },
     {
       "list_entry_id": 484290854,
@@ -10446,7 +10511,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1748410871,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882406
+      "media_updated_at_unix": 1796976009
     },
     {
       "list_entry_id": 475132139,
@@ -10494,7 +10559,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796875223
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 486651077,
@@ -10561,7 +10626,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1749530733,
       "list_updated_at_unix": 1791903087,
-      "media_updated_at_unix": 1796871642
+      "media_updated_at_unix": 1796968826
     },
     {
       "list_entry_id": 475132137,
@@ -10647,7 +10712,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791903097,
-      "media_updated_at_unix": 1796882421
+      "media_updated_at_unix": 1796976027
     },
     {
       "list_entry_id": 475132143,
@@ -10716,7 +10781,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791903095,
-      "media_updated_at_unix": 1796882425
+      "media_updated_at_unix": 1796976045
     },
     {
       "list_entry_id": 491047610,
@@ -10822,7 +10887,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1751547991,
       "list_updated_at_unix": 1791833362,
-      "media_updated_at_unix": 1796882431
+      "media_updated_at_unix": 1796972415
     },
     {
       "list_entry_id": 480724281,
@@ -10867,7 +10932,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1747027053,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882463
+      "media_updated_at_unix": 1796976047
     },
     {
       "list_entry_id": 524203719,
@@ -10909,7 +10974,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1767098437,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 498224636,
@@ -10968,7 +11033,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1754389305,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878877
+      "media_updated_at_unix": 1796972411
     },
     {
       "list_entry_id": 530623727,
@@ -11040,7 +11105,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1769081573,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882412
+      "media_updated_at_unix": 1796976027
     },
     {
       "list_entry_id": 483624576,
@@ -11096,7 +11161,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1748131615,
       "list_updated_at_unix": 1791903094,
-      "media_updated_at_unix": 1796882442
+      "media_updated_at_unix": 1796976029
     },
     {
       "list_entry_id": 489859194,
@@ -11146,7 +11211,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1751079676,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976067
     },
     {
       "list_entry_id": 599766118,
@@ -11191,7 +11256,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1790953759,
       "list_updated_at_unix": 1796105520,
-      "media_updated_at_unix": 1796882409
+      "media_updated_at_unix": 1796972417
     },
     {
       "list_entry_id": 599772624,
@@ -11238,7 +11303,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1790956271,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882461
+      "media_updated_at_unix": 1796976035
     },
     {
       "list_entry_id": 560896440,
@@ -11342,7 +11407,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1778681172,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882410
+      "media_updated_at_unix": 1796972406
     },
     {
       "list_entry_id": 505395814,
@@ -11442,7 +11507,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1758194541,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796878916
+      "media_updated_at_unix": 1796976026
     },
     {
       "list_entry_id": 475132134,
@@ -11485,7 +11550,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 0,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796871706
+      "media_updated_at_unix": 1796972508
     },
     {
       "list_entry_id": 579139337,
@@ -11564,7 +11629,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1783746579,
       "list_updated_at_unix": 1792332545,
-      "media_updated_at_unix": 1796882425
+      "media_updated_at_unix": 1796976027
     },
     {
       "list_entry_id": 592240065,
@@ -11634,7 +11699,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788233208,
       "list_updated_at_unix": 1795445748,
-      "media_updated_at_unix": 1796878811
+      "media_updated_at_unix": 1796976008
     },
     {
       "list_entry_id": 551325776,
@@ -11682,7 +11747,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1776498054,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882428
+      "media_updated_at_unix": 1796976044
     },
     {
       "list_entry_id": 554465828,
@@ -11757,7 +11822,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1777544580,
       "list_updated_at_unix": 1791810575,
-      "media_updated_at_unix": 1796882414
+      "media_updated_at_unix": 1796976041
     },
     {
       "list_entry_id": 564077097,
@@ -11845,7 +11910,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1779464643,
       "list_updated_at_unix": 1792583780,
-      "media_updated_at_unix": 1796882421
+      "media_updated_at_unix": 1796976014
     },
     {
       "list_entry_id": 614331478,
@@ -11899,7 +11964,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1796131802,
       "list_updated_at_unix": 1796131802,
-      "media_updated_at_unix": 1796882437
+      "media_updated_at_unix": 1796976070
     },
     {
       "list_entry_id": 614331553,
@@ -11942,7 +12007,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1796131850,
       "list_updated_at_unix": 1796131850,
-      "media_updated_at_unix": 1796882420
+      "media_updated_at_unix": 1796976051
     },
     {
       "list_entry_id": 538302440,
@@ -12005,7 +12070,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1772324448,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882451
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 580841012,
@@ -12076,7 +12141,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1784205240,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882426
+      "media_updated_at_unix": 1796972408
     },
     {
       "list_entry_id": 554465929,
@@ -12108,7 +12173,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1777544656,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882441
+      "media_updated_at_unix": 1796972508
     },
     {
       "list_entry_id": 599753399,
@@ -12201,7 +12266,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1790948581,
       "list_updated_at_unix": 1795860361,
-      "media_updated_at_unix": 1796882426
+      "media_updated_at_unix": 1796976007
     },
     {
       "list_entry_id": 569138513,
@@ -12269,7 +12334,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1780925172,
       "list_updated_at_unix": 1791903088,
-      "media_updated_at_unix": 1796882406
+      "media_updated_at_unix": 1796972435
     },
     {
       "list_entry_id": 536061137,
@@ -12330,7 +12395,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1771300361,
       "list_updated_at_unix": 1792583879,
-      "media_updated_at_unix": 1796878916
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 546116840,
@@ -12387,7 +12452,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1775035302,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882438
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 545257707,
@@ -12435,7 +12500,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1774785678,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882465
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 592229710,
@@ -12483,7 +12548,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788228665,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796868120
+      "media_updated_at_unix": 1796972508
     },
     {
       "list_entry_id": 572758749,
@@ -12527,7 +12592,7 @@
       "repeat_count": 0,
       "list_created_at_unix": 1782108968,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882515
+      "media_updated_at_unix": 1796976099
     },
     {
       "list_entry_id": 592240168,
@@ -12594,7 +12659,55 @@
       "repeat_count": 0,
       "list_created_at_unix": 1788233279,
       "list_updated_at_unix": 1791377334,
-      "media_updated_at_unix": 1796882404
+      "media_updated_at_unix": 1796976005
+    },
+    {
+      "list_entry_id": 616831706,
+      "media_id": 220827,
+      "title": {
+        "english": null,
+        "romaji": "Ogami Tsumiki to Kinichijou.",
+        "native": "尾守つみきと奇日常。"
+      },
+      "status": "PLANNING",
+      "progress": 0,
+      "score": 0,
+      "started_at": null,
+      "completed_at": null,
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Supernatural"
+      ],
+      "studios": [
+        {
+          "id": 561,
+          "name": "A-1 Pictures",
+          "is_main": true,
+          "is_animation_studio": true
+        },
+        {
+          "id": 17,
+          "name": "Aniplex",
+          "is_main": false,
+          "is_animation_studio": false
+        }
+      ],
+      "release_year": 2027,
+      "release_date": {
+        "year": 2027,
+        "month": null,
+        "day": null
+      },
+      "episode_count": null,
+      "format": "TV",
+      "site_url": "https://anilist.co/anime/220827",
+      "custom_lists": [],
+      "hidden_from_status_lists": false,
+      "repeat_count": 0,
+      "list_created_at_unix": 1796967676,
+      "list_updated_at_unix": 1796967676,
+      "media_updated_at_unix": 1796976022
     }
   ]
 }
