@@ -1,6 +1,6 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-11T08:24:58Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-12T08:39:56Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
@@ -11,7 +11,7 @@ For questions about every title or detailed metadata, see [anime-list.json](anim
 - Currently watching: **4**
 - Rated entries: **74**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.873 / 7.35**
+- Mean / median of positive personal scores: **6.915 / 7.35**
 - Zero or missing scores are excluded from score statistics.
 
 Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEATING 0.
@@ -33,14 +33,14 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 
 ## Currently watching
 
-- A Certain Dark Item: episode 6/11; 6.8.
-- Clannad: episode 8/23; 6.2.
-- Even the Student Council Has Its Holes!: episode 8/12; 3.7.
-- FX Fighter Kurumi-chan: episode 9/12; 3.6.
+- A Certain Dark Item: episode 7/11; 6.1.
+- Clannad: episode 10/23; 5.8.
+- Even the Student Council Has Its Holes!: episode 9/12; 5.6.
+- FX Fighter Kurumi-chan: episode 11/12; 6.
 
 ## Recently completed
 
-- 2026-12-02: Made in Abyss: Retsujitsu no Ougonkyou - Papa to Issho (6.2).
+- 2026-12-02: Made in Abyss: Retsujitsu no Ougonkyou - Papa to Issho (6.5).
 - 2026-12-02: Chainsaw Man (7.7).
 - 2026-11-28: Rascal Does Not Dream of a Dreaming Girl (5.5).
 - 2026-11-15: Rascal Does Not Dream of Bunny Girl Senpai (7.2).
@@ -59,8 +59,6 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 | 2.3 | 1 |
 | 2.8 | 1 |
 | 3.5 | 2 |
-| 3.6 | 1 |
-| 3.7 | 1 |
 | 4 | 1 |
 | 4.2 | 2 |
 | 4.5 | 2 |
@@ -69,23 +67,24 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 | 5.2 | 1 |
 | 5.4 | 1 |
 | 5.5 | 1 |
-| 5.8 | 1 |
-| 6 | 2 |
-| 6.2 | 2 |
+| 5.6 | 1 |
+| 5.8 | 2 |
+| 6 | 3 |
+| 6.1 | 1 |
 | 6.3 | 1 |
-| 6.5 | 3 |
+| 6.5 | 4 |
 | 6.6 | 2 |
-| 6.8 | 4 |
+| 6.8 | 3 |
 | 7 | 3 |
 | 7.2 | 1 |
 | 7.3 | 1 |
 | 7.4 | 2 |
 | 7.5 | 4 |
-| 7.6 | 1 |
+| 7.6 | 2 |
 | 7.7 | 1 |
 | 7.8 | 3 |
 | 7.9 | 1 |
-| 8 | 4 |
+| 8 | 3 |
 | 8.2 | 2 |
 | 8.3 | 1 |
 | 8.4 | 2 |
@@ -108,13 +107,13 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 10 | 12 |
 | 2024 | 5 | 5 |
 | 2025 | 19 | 13 |
-| 2026 | 40 | 37 |
+| 2026 | 40 | 38 |
 
 ## Ratings by release year
 
 | Release year | Rated entries | Mean | Median |
 | ---: | ---: | ---: | ---: |
-| 2007 | 1 | 6.2 | 6.2 |
+| 2007 | 1 | 5.8 | 5.8 |
 | 2008 | 1 | 9.2 | 9.2 |
 | 2009 | 1 | 7.4 | 7.4 |
 | 2010 | 2 | 7.0 | 7.0 |
@@ -129,8 +128,8 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2019 | 3 | 7.833 | 8 |
 | 2020 | 4 | 7.925 | 7.95 |
 | 2021 | 4 | 7.275 | 7.4 |
-| 2022 | 11 | 7.1 | 7.6 |
-| 2023 | 4 | 8.0 | 7.75 |
+| 2022 | 11 | 7.127 | 7.6 |
+| 2023 | 4 | 7.9 | 7.55 |
 | 2024 | 3 | 7.533 | 7.5 |
 | 2025 | 13 | 5.792 | 6.8 |
-| 2026 | 13 | 5.369 | 5.2 |
+| 2026 | 13 | 5.646 | 5.6 |
