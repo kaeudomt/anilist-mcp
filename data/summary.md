@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-12T08:39:56Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-13T06:49:00Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
-- Total entries: **184**
-- Completed: **69**
+- Total entries: **185**
+- Completed: **70**
 - Currently watching: **4**
-- Rated entries: **74**
+- Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.915 / 7.35**
+- Mean / median of positive personal scores: **6.924 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEATING 0.
+Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -40,6 +40,7 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 
 ## Recently completed
 
+- 2026-12-12: Chainsaw Man – The Movie: Reze Arc (7.6).
 - 2026-12-02: Made in Abyss: Retsujitsu no Ougonkyou - Papa to Issho (6.5).
 - 2026-12-02: Chainsaw Man (7.7).
 - 2026-11-28: Rascal Does Not Dream of a Dreaming Girl (5.5).
@@ -49,7 +50,6 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 - 2026-10-20: Marulk's Daily Life (6.5).
 - 2026-10-20: Made in Abyss: Dawn of the Deep Soul (10).
 - 2026-10-19: Made in Abyss (8.5).
-- 2026-10-13: Love, Chunibyo & Other Delusions: Take on Me (8.2).
 
 ## Score distribution
 
@@ -80,7 +80,7 @@ Status counts: COMPLETED 69, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 | 7.3 | 1 |
 | 7.4 | 2 |
 | 7.5 | 4 |
-| 7.6 | 2 |
+| 7.6 | 3 |
 | 7.7 | 1 |
 | 7.8 | 3 |
 | 7.9 | 1 |
@@ -107,7 +107,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 10 | 12 |
 | 2024 | 5 | 5 |
 | 2025 | 19 | 13 |
-| 2026 | 40 | 38 |
+| 2026 | 41 | 39 |
 
 ## Ratings by release year
 
@@ -131,5 +131,5 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2022 | 11 | 7.127 | 7.6 |
 | 2023 | 4 | 7.9 | 7.55 |
 | 2024 | 3 | 7.533 | 7.5 |
-| 2025 | 13 | 5.792 | 6.8 |
+| 2025 | 14 | 5.921 | 6.8 |
 | 2026 | 13 | 5.646 | 5.6 |

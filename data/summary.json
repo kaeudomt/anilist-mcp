@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-12T08:39:56Z",
+  "refreshed_at_utc": "2026-12-13T06:49:00Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
-  "total_entries": 184,
-  "completed_count": 69,
+  "total_entries": 185,
+  "completed_count": 70,
   "currently_watching_count": 4,
   "status_counts": {
-    "COMPLETED": 69,
+    "COMPLETED": 70,
     "CURRENT": 4,
     "DROPPED": 6,
     "PAUSED": 1,
     "PLANNING": 104,
     "REPEATING": 0
   },
-  "rated_entries": 74,
-  "mean_score": 6.915,
-  "median_score": 7.35,
+  "rated_entries": 75,
+  "mean_score": 6.924,
+  "median_score": 7.4,
   "score_distribution": [
     {
       "score": 2,
@@ -121,7 +121,7 @@
     },
     {
       "score": 7.6,
-      "count": 2
+      "count": 3
     },
     {
       "score": 7.7,
@@ -328,6 +328,20 @@
   ],
   "recently_completed": [
     {
+      "media_id": 171627,
+      "title": "Chainsaw Man – The Movie: Reze Arc",
+      "status": "COMPLETED",
+      "score": 7.6,
+      "progress": 1,
+      "episode_count": 1,
+      "completed_at": {
+        "year": 2026,
+        "month": 12,
+        "day": 12
+      },
+      "site_url": "https://anilist.co/anime/171627"
+    },
+    {
       "media_id": 153791,
       "title": "Made in Abyss: Retsujitsu no Ougonkyou - Papa to Issho",
       "status": "COMPLETED",
@@ -452,20 +466,6 @@
         "day": 19
       },
       "site_url": "https://anilist.co/anime/97986"
-    },
-    {
-      "media_id": 98762,
-      "title": "Love, Chunibyo & Other Delusions: Take on Me",
-      "status": "COMPLETED",
-      "score": 8.2,
-      "progress": 1,
-      "episode_count": 1,
-      "completed_at": {
-        "year": 2026,
-        "month": 10,
-        "day": 13
-      },
-      "site_url": "https://anilist.co/anime/98762"
     }
   ],
   "currently_watching": [
@@ -537,8 +537,8 @@
     },
     {
       "year": 2026,
-      "started": 40,
-      "completed": 38
+      "started": 41,
+      "completed": 39
     }
   ],
   "ratings_by_release_year": [
@@ -652,8 +652,8 @@
     },
     {
       "year": 2025,
-      "rated_entries": 13,
-      "mean_score": 5.792,
+      "rated_entries": 14,
+      "mean_score": 5.921,
       "median_score": 6.8
     },
     {
