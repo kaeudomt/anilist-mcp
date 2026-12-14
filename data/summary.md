@@ -1,6 +1,6 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-13T06:49:00Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-14T06:59:34Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
@@ -11,7 +11,7 @@ For questions about every title or detailed metadata, see [anime-list.json](anim
 - Currently watching: **4**
 - Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.924 / 7.4**
+- Mean / median of positive personal scores: **6.921 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
 Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEATING 0.
@@ -33,9 +33,9 @@ Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 
 ## Currently watching
 
-- A Certain Dark Item: episode 7/11; 6.1.
+- A Certain Dark Item: episode 8/11; 5.7.
 - Clannad: episode 10/23; 5.8.
-- Even the Student Council Has Its Holes!: episode 9/12; 5.6.
+- Even the Student Council Has Its Holes!: episode 10/12; 5.8.
 - FX Fighter Kurumi-chan: episode 11/12; 6.
 
 ## Recently completed
@@ -67,10 +67,9 @@ Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEA
 | 5.2 | 1 |
 | 5.4 | 1 |
 | 5.5 | 1 |
-| 5.6 | 1 |
-| 5.8 | 2 |
+| 5.7 | 1 |
+| 5.8 | 3 |
 | 6 | 3 |
-| 6.1 | 1 |
 | 6.3 | 1 |
 | 6.5 | 4 |
 | 6.6 | 2 |
@@ -132,4 +131,4 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 4 | 7.9 | 7.55 |
 | 2024 | 3 | 7.533 | 7.5 |
 | 2025 | 14 | 5.921 | 6.8 |
-| 2026 | 13 | 5.646 | 5.6 |
+| 2026 | 13 | 5.631 | 5.7 |
