@@ -1,12 +1,12 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-14T06:59:34Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-15T13:15:10Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
-- Total entries: **185**
+- Total entries: **186**
 - Completed: **70**
 - Currently watching: **4**
 - Rated entries: **75**
@@ -14,7 +14,7 @@ For questions about every title or detailed metadata, see [anime-list.json](anim
 - Mean / median of positive personal scores: **6.921 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 104, REPEATING 0.
+Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 105, REPEATING 0.
 
 ## Ten highest-rated anime
 
