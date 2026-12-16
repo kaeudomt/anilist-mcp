@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-15T13:15:10Z",
+  "refreshed_at_utc": "2026-12-16T07:56:30Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
   "total_entries": 186,
@@ -470,7 +470,7 @@
       "title": "A Certain Dark Item",
       "status": "CURRENT",
       "score": 5.7,
-      "progress": 8,
+      "progress": 9,
       "episode_count": 11,
       "completed_at": null,
       "site_url": "https://anilist.co/anime/186742"

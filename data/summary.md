@@ -1,6 +1,6 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-15T13:15:10Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-16T07:56:30Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
@@ -33,7 +33,7 @@ Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 105, REPEA
 
 ## Currently watching
 
-- A Certain Dark Item: episode 8/11; 5.7.
+- A Certain Dark Item: episode 9/11; 5.7.
 - Clannad: episode 10/23; 5.8.
 - Even the Student Council Has Its Holes!: episode 10/12; 5.8.
 - FX Fighter Kurumi-chan: episode 11/12; 6.
