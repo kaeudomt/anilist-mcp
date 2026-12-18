@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-17T21:01:56Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-18T21:00:32Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
 - Total entries: **187**
-- Completed: **70**
-- Currently watching: **4**
+- Completed: **71**
+- Currently watching: **3**
 - Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
 - Mean / median of positive personal scores: **6.921 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 106, REPEATING 0.
+Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 106, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -36,10 +36,10 @@ Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 106, REPEA
 - A Certain Dark Item: episode 9/11; 5.7.
 - Clannad: episode 10/23; 5.8.
 - Even the Student Council Has Its Holes!: episode 10/12; 5.8.
-- FX Fighter Kurumi-chan: episode 11/12; 6.
 
 ## Recently completed
 
+- 2026-12-18: FX Fighter Kurumi-chan (6).
 - 2026-12-12: Chainsaw Man – The Movie: Reze Arc (7.6).
 - 2026-12-02: Made in Abyss: Retsujitsu no Ougonkyou - Papa to Issho (6.5).
 - 2026-12-02: Chainsaw Man (7.7).
@@ -49,7 +49,6 @@ Status counts: COMPLETED 70, CURRENT 4, DROPPED 6, PAUSED 1, PLANNING 106, REPEA
 - 2026-10-21: To You in the Beyond (7).
 - 2026-10-20: Marulk's Daily Life (6.5).
 - 2026-10-20: Made in Abyss: Dawn of the Deep Soul (10).
-- 2026-10-19: Made in Abyss (8.5).
 
 ## Score distribution
 

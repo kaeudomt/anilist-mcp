@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "username": "kaeudomt",
-  "refreshed_at_utc": "2026-12-17T21:01:56Z",
+  "refreshed_at_utc": "2026-12-18T21:00:32Z",
   "score_format": "POINT_10_DECIMAL",
   "score_scope": "All entries with a personal score greater than zero; zero means unrated.",
   "total_entries": 187,
-  "completed_count": 70,
-  "currently_watching_count": 4,
+  "completed_count": 71,
+  "currently_watching_count": 3,
   "status_counts": {
-    "COMPLETED": 70,
-    "CURRENT": 4,
+    "COMPLETED": 71,
+    "CURRENT": 3,
     "DROPPED": 6,
     "PAUSED": 1,
     "PLANNING": 106,
@@ -324,6 +324,20 @@
   ],
   "recently_completed": [
     {
+      "media_id": 206401,
+      "title": "FX Fighter Kurumi-chan",
+      "status": "COMPLETED",
+      "score": 6,
+      "progress": 12,
+      "episode_count": 12,
+      "completed_at": {
+        "year": 2026,
+        "month": 12,
+        "day": 18
+      },
+      "site_url": "https://anilist.co/anime/206401"
+    },
+    {
       "media_id": 171627,
       "title": "Chainsaw Man – The Movie: Reze Arc",
       "status": "COMPLETED",
@@ -448,20 +462,6 @@
         "day": 20
       },
       "site_url": "https://anilist.co/anime/100643"
-    },
-    {
-      "media_id": 97986,
-      "title": "Made in Abyss",
-      "status": "COMPLETED",
-      "score": 8.5,
-      "progress": 13,
-      "episode_count": 13,
-      "completed_at": {
-        "year": 2026,
-        "month": 10,
-        "day": 19
-      },
-      "site_url": "https://anilist.co/anime/97986"
     }
   ],
   "currently_watching": [
@@ -494,20 +494,6 @@
       "episode_count": 12,
       "completed_at": null,
       "site_url": "https://anilist.co/anime/191656"
-    },
-    {
-      "media_id": 206401,
-      "title": "FX Fighter Kurumi-chan",
-      "status": "CURRENT",
-      "score": 6,
-      "progress": 11,
-      "episode_count": 12,
-      "completed_at": {
-        "year": 2026,
-        "month": 12,
-        "day": 11
-      },
-      "site_url": "https://anilist.co/anime/206401"
     }
   ],
   "viewing_statistics_by_year": [
