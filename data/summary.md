@@ -1,6 +1,6 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-18T21:00:32Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-19T20:09:28Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
@@ -11,7 +11,7 @@ For questions about every title or detailed metadata, see [anime-list.json](anim
 - Currently watching: **3**
 - Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.921 / 7.4**
+- Mean / median of positive personal scores: **6.924 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
 Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 106, REPEATING 0.
@@ -34,7 +34,7 @@ Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 106, REPEA
 ## Currently watching
 
 - A Certain Dark Item: episode 9/11; 5.7.
-- Clannad: episode 10/23; 5.8.
+- Clannad: episode 11/23; 6.
 - Even the Student Council Has Its Holes!: episode 10/12; 5.8.
 
 ## Recently completed
@@ -67,8 +67,8 @@ Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 106, REPEA
 | 5.4 | 1 |
 | 5.5 | 1 |
 | 5.7 | 1 |
-| 5.8 | 3 |
-| 6 | 3 |
+| 5.8 | 2 |
+| 6 | 4 |
 | 6.3 | 1 |
 | 6.5 | 4 |
 | 6.6 | 2 |
@@ -111,7 +111,7 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 
 | Release year | Rated entries | Mean | Median |
 | ---: | ---: | ---: | ---: |
-| 2007 | 1 | 5.8 | 5.8 |
+| 2007 | 1 | 6 | 6 |
 | 2008 | 1 | 9.2 | 9.2 |
 | 2009 | 1 | 7.4 | 7.4 |
 | 2010 | 2 | 7.0 | 7.0 |
