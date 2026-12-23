@@ -1,20 +1,20 @@
 # kaeudomt's anime summary (for AniList, unofficial)
 
-Last refreshed (UTC): **2026-12-22T21:51:20Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
+Last refreshed (UTC): **2026-12-23T21:52:18Z**. This scheduled snapshot of public AniList data is stored in a GitHub repository.
 
 For questions about every title or detailed metadata, see [anime-list.json](anime-list.json). For compact machine-readable totals, see [summary.json](summary.json).
 
 ## Counts and scores
 
-- Total entries: **188**
+- Total entries: **191**
 - Completed: **71**
 - Currently watching: **3**
 - Rated entries: **75**
 - Score format: **POINT_10_DECIMAL** (original AniList values)
-- Mean / median of positive personal scores: **6.941 / 7.4**
+- Mean / median of positive personal scores: **6.923 / 7.4**
 - Zero or missing scores are excluded from score statistics.
 
-Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 107, REPEATING 0.
+Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 110, REPEATING 0.
 
 ## Ten highest-rated anime
 
@@ -33,9 +33,9 @@ Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 107, REPEA
 
 ## Currently watching
 
-- A Certain Dark Item: episode 9/11; 5.7.
+- A Certain Dark Item: episode 10/11; 6.1.
 - Clannad: episode 14/23; 7.3.
-- Even the Student Council Has Its Holes!: episode 10/12; 5.8.
+- Even the Student Council Has Its Holes!: episode 11/12; 4.
 
 ## Recently completed
 
@@ -58,7 +58,7 @@ Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 107, REPEA
 | 2.3 | 1 |
 | 2.8 | 1 |
 | 3.5 | 2 |
-| 4 | 1 |
+| 4 | 2 |
 | 4.2 | 2 |
 | 4.5 | 2 |
 | 4.8 | 1 |
@@ -66,9 +66,9 @@ Status counts: COMPLETED 71, CURRENT 3, DROPPED 6, PAUSED 1, PLANNING 107, REPEA
 | 5.2 | 1 |
 | 5.4 | 1 |
 | 5.5 | 1 |
-| 5.7 | 1 |
-| 5.8 | 2 |
+| 5.8 | 1 |
 | 6 | 3 |
+| 6.1 | 1 |
 | 6.3 | 1 |
 | 6.5 | 4 |
 | 6.6 | 2 |
@@ -130,4 +130,4 @@ These counts use the dates recorded on AniList entries, not an episode-by-episod
 | 2023 | 4 | 7.9 | 7.55 |
 | 2024 | 3 | 7.533 | 7.5 |
 | 2025 | 14 | 5.921 | 6.8 |
-| 2026 | 13 | 5.631 | 5.7 |
+| 2026 | 13 | 5.523 | 5.4 |
